@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2026-11-19T18:59:52.086Z",
+    "title": "Başlık",
+    "description": "FrontEnd Tamiri",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "Musa",
+    "createdAt": "2026-11-19T18:59:52.086Z"
+  },
+  {
+    "id": "2026-11-19T19:00:29.870Z",
+    "title": "Mobile",
+    "description": "Mobil hakkkında açıklama",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "Merve",
+    "createdAt": "2026-11-19T19:00:29.870Z"
+  },
+  {
+    "id": "2026-11-19T19:02:55.519Z",
+    "title": "Unit Test",
+    "description": "Açıklama",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "Sinem",
+    "createdAt": "2026-11-19T19:02:55.519Z"
+  },
+  {
+    "id": "2026-11-19T19:08:39.150Z",
+    "title": "Ai Test",
+    "description": "Açıklama",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "Merve",
+    "createdAt": "2026-11-19T19:08:39.150Z"
+  }
+]
